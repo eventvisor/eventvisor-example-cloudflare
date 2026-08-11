@@ -1,15 +1,15 @@
 {
-  "name": "@eventvisor/project-yml",
+  "name": "@eventvisor/example-cloudflare",
   "private": true,
-  "version": "0.1.0",
-  "description": "Example Eventvisor project using YAML",
+  "version": "1.0.0",
+  "description": "Example Eventvisor v1 project deployed to Cloudflare Pages",
   "scripts": {
     "lint": "eventvisor lint",
     "build": "eventvisor build",
     "test": "eventvisor test"
   },
   "dependencies": {
-    "@eventvisor/cli": "^0.22.0",
-    "wrangler": "^4.63.0"
+    "@eventvisor/cli": "1.0.0",
+    "wrangler": "4.121.0"
   }
 }
